@@ -5,6 +5,8 @@
 
   [第三周 7/27~8/2](https://github.com/CMS-Project/CMS/wiki/3rd-week-7.27~8.2)
 
+  [第四周 8/3~8/9](https://github.com/CMS-Project/CMS/wiki/4th-week-8.3~8.9)
+
 # 教程、经验分享
   [centOS与mysql的安装](https://github.com/CMS-Project/CMS/wiki/centOS%E4%B8%8Emysql%E7%9A%84%E5%AE%89%E8%A3%85) by Rogers and ioshub
 
