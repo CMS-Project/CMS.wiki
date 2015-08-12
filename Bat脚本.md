@@ -1,7 +1,7 @@
 功能：此脚本就是多个命令的集合，能够一次性编译，为懒人服务。
 
 内容：
-1.cd CMS                                        #进入目录
+1.cd CMS                             s#进入目录
 2.qmake -r "CONFIG+=debug"                  
 3.mingw32-make
 4.start explorer http://localhost:8800/CMS      #打开网址http://localhost:8800/CMS
